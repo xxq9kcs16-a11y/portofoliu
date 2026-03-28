@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofoliu Iancu Ana Maria Raluca</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #020617;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085") center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.typing {
+    border-right: 3px solid white;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 4s steps(40) forwards;
+}
+
+@keyframes typing {
+    from {width: 0}
+    to {width: 100%}
+}
+
+.section {
+    padding: 100px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 1s;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #0f172a;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    width: 280px;
+    transition: 0.4s;
+    box-shadow: 0 0 20px rgba(56,189,248,0.2);
+}
+
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #38bdf8;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #38bdf8;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>Portofoliu</h2>
+<div>
+<a href="#home">Home</a>
+<a href="#despre">Despre</a>
+<a href="#competente">Competențe</a>
+<a href="#proiecte">Proiecte</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<h1 class="typing">Iancu Ana Maria Raluca</h1>
+<p>Elevă în clasa a XII-a - profil Mate-Informatică</p>
+<button class="btn" onclick="scrollToSection()">Explorează</button>
+</section>
+
+<section class="section" id="despre">
+<h2>Despre mine</h2>
+
+<p>Sunt elevă în clasa a XII-a la profil Mate-Informatică și sunt pasionată de domeniul tehnologiei informației.</p>
+
+<p>În cadrul liceului am dobândit cunoștințe solide în programare și dezvoltare web, lucrând cu limbaje precum C++ și HTML/CSS.</p>
+
+<p>Îmi doresc să îmi continui studiile în domeniul IT și să îmi dezvolt abilitățile pentru a deveni specialist în acest domeniu.</p>
+
+<div class="card-container">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<p>Studiu și practică</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+<p>Programare</p>
+</div>
+</div>
+
+</section>
+
+<section class="section" id="competente">
+<h2>Competențe</h2>
+
+<div class="card-container">
+<div class="card">
+<h3>C++</h3>
+<p>Rezolvarea de probleme algoritmice și dezvoltarea gândirii logice.</p>
+</div>
+
+<div class="card">
+<h3>HTML & CSS</h3>
+<p>Crearea și stilizarea paginilor web moderne și responsive.</p>
+</div>
+
+<div class="card">
+<h3>Lucru în echipă</h3>
+<p>Capacitatea de a colabora și de a comunica eficient.</p>
+</div>
+</div>
+
+</section>
+
+<section class="section" id="proiecte">
+<h2>Proiectele mele</h2>
+
+<div class="card-container">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4">
+<h3>Site web</h3>
+<p>Proiect realizat pentru atestat, utilizând HTML, CSS și JavaScript.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd">
+<h3>Probleme C++</h3>
+<p>Rezolvarea de probleme algoritmice pentru dezvoltarea logicii.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+<h3>Mini aplicații</h3>
+<p>Aplicații simple pentru aprofundarea cunoștințelor.</p>
+</div>
+</div>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact</h2>
+
+<p>Pentru orice întrebări sau colaborări, mă puteți contacta folosind informațiile de mai jos:</p>
+
+<p>Email: ralucaiancu749@gmail.com</p>
+<p>Telefon: +40 (735) 983 021</p>
+
+</section>
+
+<footer>
+<p>© 2026 Portofoliu Iancu Ana Maria Raluca</p>
+</footer>
+
+<script>
+function scrollToSection() {
+document.getElementById("despre").scrollIntoView({behavior: "smooth"});
+}
+
+const sections = document.querySelectorAll(".section");
+
+window.addEventListener("scroll", () => {
+sections.forEach(section => {
+const top = section.getBoundingClientRect().top;
+if (top < window.innerHeight - 100) {
+section.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
